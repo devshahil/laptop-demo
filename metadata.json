@@ -1,0 +1,6 @@
+{
+  "name": "Refurbished Laptop E-Commerce",
+  "description": "A premium, minimalist e-commerce platform for refurbished laptops in India, featuring advanced search and filters, secure cart, checkout, simulation of WhatsApp and Razorpay ordering modes, and an interactive admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
